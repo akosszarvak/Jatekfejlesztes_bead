@@ -28,22 +28,28 @@ public class Enemy : MonoBehaviour
     public void TakeDamage(int damage)
     {
         currentHealth -= damage;
-        StartCoroutine(FlashWhite());
+
         if(currentHealth <= 0)
         {
-            Die();
+             StartCoroutine(Die());
+        } else
+        {
+            StartCoroutine(FlashRed());
         }
     }
 
-    private IEnumerator FlashWhite()
+    private IEnumerator FlashRed()
     {
-        spriteRenderer.color = Color.white;
+        spriteRenderer.color = Color.red;
         yield return new WaitForSeconds(0.2f);
         spriteRenderer.color = ogColor;
     }
 
-    void Die()
+    private IEnumerator Die()
     {
+        Collider2D col = GetComponent<Collider2D>();
+        if(col != null) col.enabled = false;
+        yield return StartCoroutine(FlashRed());
         Destroy(gameObject);
     }
 }

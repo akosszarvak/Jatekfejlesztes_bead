@@ -5,9 +5,13 @@ using UnityEngine.InputSystem;
 public class Player : MonoBehaviour
 {
     public float speed = 5f;
+    public int facingDirection = 1;
     private Rigidbody2D rb;
-private Vector2 direction;
+    public Animator anim;
+    public SpriteRenderer sprite;
+    private Vector2 direction;
     
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -18,6 +22,10 @@ private Vector2 direction;
     void Update()
     {
        PlayerMovement();
+
+ 
+       anim.SetFloat("horizontal", Mathf.Abs(direction.x));
+       anim.SetFloat("vertical", Mathf.Abs(direction.y));
 
        if(rb != null)
         {
