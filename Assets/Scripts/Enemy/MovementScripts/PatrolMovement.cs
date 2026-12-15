@@ -5,9 +5,13 @@ public class PatrolMovement : EnemyMovement
     public Transform[] patrolPoints;
     public int currentPoint;
 
-   public override void Move(Transform target)
+   public override void Move(Transform target, bool isAttacking)
     {
-        base.Move(target);
+        base.Move(target, isAttacking);
+        if (isAttacking)
+        {
+           return;
+        }
 
         Vector2 direction = (patrolPoints[currentPoint].position - transform.position).normalized;
         Vector2 velocity = direction * speed;

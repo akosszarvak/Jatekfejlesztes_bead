@@ -1,15 +1,19 @@
-using UnityEditor.Experimental.GraphView;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
+
 
 public class Player : MonoBehaviour
 {
     public float speed = 5f;
     public int facingDirection = 1;
+    public SpriteRenderer sprite;
+
     private Rigidbody2D rb;
     public Animator anim;
-    public SpriteRenderer sprite;
     private Vector2 direction;
+
+    private bool canMove = true;
     
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -27,7 +31,12 @@ public class Player : MonoBehaviour
        anim.SetFloat("horizontal", Mathf.Abs(direction.x));
        anim.SetFloat("vertical", Mathf.Abs(direction.y));
 
-       if(rb != null)
+ 
+    }
+
+    void FixedUpdate()
+    {
+        if(rb != null && canMove)
         {
             rb.linearVelocity = direction * speed;
         } else
@@ -54,5 +63,33 @@ public class Player : MonoBehaviour
         {
             direction = Vector2.zero;
         }
+    }
+
+    public void Knockback(Transform origin, float knockbackPower, float knockbackDuration)
+    {
+        StartCoroutine(KnockBackRoutine(origin, knockbackPower, knockbackDuration));
+    }
+
+    IEnumerator KnockBackRoutine(Transform origin, float knockbackPower, float knockbackDuration)
+    {
+        disableMovement();
+
+        // calculate knocback direction
+        Vector2 direction = (transform.position - origin.position).normalized;
+        rb.linearVelocity = direction * knockbackPower;
+
+        yield return new WaitForSeconds(knockbackDuration);
+        rb.linearVelocity = Vector2.zero;
+        enableMovement();
+    }
+
+    void disableMovement()
+    {
+        canMove = false;
+    }
+
+    void enableMovement()
+    {
+        canMove = true;
     }
 }

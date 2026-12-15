@@ -1,16 +1,16 @@
 using TMPro;
 using UnityEngine;
 
-public class PlayerHealth : MonoBehaviour
+public class PlayerHealth : Health
 {
-   public int currentHealth;
-   public int maxHealth;
+
 
    public TMP_Text healthText;
    public Animator healthTextAnim;
 
     private void Start()
     {
+        base.Start();
         healthText.text = "HP: " + currentHealth + " / " + maxHealth;
     }
    public void ChangeHealth(int amount)

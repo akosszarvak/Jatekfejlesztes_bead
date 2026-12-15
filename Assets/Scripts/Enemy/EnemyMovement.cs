@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class EnemyMovement : MonoBehaviour
@@ -22,9 +23,13 @@ public class EnemyMovement : MonoBehaviour
         }
     }
 
-    public virtual void Move(Transform target)
+    public virtual void Move(Transform target, bool isAttacking)
     {
-        
+        if (isAttacking)
+        {
+            rb.linearVelocity = Vector2.zero;
+            UpdateMovementAnimator(Vector2.zero);
+        }
     }
 
 
@@ -34,7 +39,7 @@ public class EnemyMovement : MonoBehaviour
         {
             return;
         }
-         anim.SetFloat("horizontal", Mathf.Abs(velocity.x));
+        anim.SetFloat("horizontal", Mathf.Abs(velocity.x));
         anim.SetFloat("vertical", Mathf.Abs(velocity.y));
     }
 

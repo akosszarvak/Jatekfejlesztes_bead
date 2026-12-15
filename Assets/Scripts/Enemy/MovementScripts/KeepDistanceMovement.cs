@@ -8,8 +8,13 @@ public class KeepDistanceMovement : EnemyMovement
 
     private bool retreating;
 
-    public override void Move(Transform target)
+    public override void Move(Transform target, bool isAttacking)
     {
+        base.Move(target, isAttacking);
+        if (isAttacking)
+        {
+            return;
+        }
         Vector2 directionToPlayer = target.position - transform.position;
         float distance = Vector2.Distance(transform.position, target.position);
 
@@ -38,7 +43,7 @@ public class KeepDistanceMovement : EnemyMovement
         }
     }
 
-    private void OnCollisionEnter2d(Collision2D collision)
+    private void OnCollisionEnter2D(Collision2D collision)
     {
         if(!retreating)
         {
