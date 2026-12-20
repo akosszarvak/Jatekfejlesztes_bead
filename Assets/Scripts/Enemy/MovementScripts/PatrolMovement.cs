@@ -7,6 +7,13 @@ public class PatrolMovement : EnemyMovement
 
    public override void Move(Transform target, bool isAttacking)
     {
+        if (patrolPoints == null || patrolPoints.Length == 0)
+        {
+            rb.linearVelocity = Vector2.zero;
+            UpdateMovementAnimator(Vector2.zero);
+            return;
+        }
+
         base.Move(target, isAttacking);
         if (isAttacking)
         {
