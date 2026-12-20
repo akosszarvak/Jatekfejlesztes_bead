@@ -1,55 +1,28 @@
 using System.Collections;
 using UnityEngine;
 
+[RequireComponent(typeof(Health))]
 public class Enemy : MonoBehaviour
 {
-    private Rigidbody2D rb;
+    private Health health;
+    
+    // gets a centralized Health component with all it's method and properties
+    private void Awake() => health = GetComponent<Health>();
+    private void OnEnable() => health.OnDied += HandleDied;
+    private void OnDisable() => health.OnDied += HandleDied;
 
-
-    public int maxHealth = 2;
-    private int currentHealth;
-    private SpriteRenderer spriteRenderer;
-    private Color ogColor;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        rb = GetComponent<Rigidbody2D>();
-        spriteRenderer = GetComponentInChildren<SpriteRenderer>();
-        currentHealth = maxHealth;
-        ogColor = spriteRenderer.color;
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
-
-    public void TakeDamage(int damage)
-    {
-        currentHealth -= damage;
-
-        if(currentHealth <= 0)
-        {
-             StartCoroutine(Die());
-        } else
-        {
-            StartCoroutine(FlashRed());
-        }
-    }
-
-    private IEnumerator FlashRed()
-    {
-        spriteRenderer.color = Color.red;
-        yield return new WaitForSeconds(0.2f);
-        spriteRenderer.color = ogColor;
-    }
-
-    private IEnumerator Die()
+    private void HandleDied()
     {
         Collider2D col = GetComponent<Collider2D>();
         if(col != null) col.enabled = false;
-        yield return StartCoroutine(FlashRed());
-        Destroy(gameObject);
+
+        EnemyController controller = GetComponent<EnemyController>();
+        if(controller != null) controller.enabled = false;
+
+        // the final flash still plays, magic number, TODO: centralize
+        Destroy(gameObject, 0.15f);
     }
+
+
+  
 }
