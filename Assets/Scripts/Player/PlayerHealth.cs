@@ -1,6 +1,7 @@
 using TMPro;
 using UnityEngine;
 
+// This file cold be moved into Player for simplicity as it's small, but keeping it seperate for now
 [RequireComponent(typeof(Health))]
 public class PlayerHealth : Health
 {

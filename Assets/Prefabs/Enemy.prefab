@@ -128,9 +128,13 @@ GameObject:
   - component: {fileID: 2421089612847538651}
   - component: {fileID: 2098941798086522845}
   - component: {fileID: 4420464471026708429}
+  - component: {fileID: 6898011966520521512}
+  - component: {fileID: -7874408806549454377}
+  - component: {fileID: 1449868911746589697}
+  - component: {fileID: -3628495631272175918}
   m_Layer: 0
   m_Name: Enemy
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -163,7 +167,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eedc1f93dcff74245a1fccfb9851b9ea, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  maxHealth: 2
 --- !u!70 &3862378958442259596
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -241,6 +244,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyController
   movement: {fileID: 4420464471026708429}
+  attack: {fileID: -3628495631272175918}
   player: {fileID: 0}
 --- !u!114 &4420464471026708429
 MonoBehaviour:
@@ -256,3 +260,58 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ChaseMovement
   speed: 2
   anim: {fileID: 0}
+--- !u!114 &6898011966520521512
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5404268924231672279}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3e91e3990888c94d96d366bd17638c6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Health
+  maxHealth: 5
+--- !u!114 &-7874408806549454377
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5404268924231672279}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 333b6dcefeb252444887accd423b258e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HitFlash
+  flashDuration: 0.15
+  flashColor: {r: 1, g: 0, b: 0, a: 1}
+--- !u!114 &1449868911746589697
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5404268924231672279}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedc1f93dcff74245a1fccfb9851b9ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Enemy
+--- !u!114 &-3628495631272175918
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5404268924231672279}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27ac8d19a597529499f512642cbdbc87, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MeleeAttack
+  range: 1
+  cooldown: 0
+  debugAttackDuration: 0.5
+  isAttacking: 0

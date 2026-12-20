@@ -9,7 +9,7 @@ public class Bullet : MonoBehaviour
        Enemy enemy = collision.GetComponent<Enemy>();
        if (enemy)
         {
-            enemy.TakeDamage(1);
+            // enemy.TakeDamage(1);
 
             Destroy(gameObject);
         }
