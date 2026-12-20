@@ -1,20 +1,28 @@
+using System;
 using UnityEngine;
 
 public class Health : MonoBehaviour
 {
-   public int currentHealth;    
-    public int maxHealth;
+    [SerializeField]
+    private int maxHealth = 5;
+    public int CurrentHealth {get; private set;} 
+    public int MaxHealth => maxHealth;   
 
+    public event Action<int, int> OnHealthChanged;
+    public event Action OnDamaged;
+    public event Action OnDied;
 
-    protected virtual void Start()
-    {
-        currentHealth = maxHealth;
-    }
+    private void Awake() => CurrentHealth = maxHealth;
+
 
 
     public virtual void TakeDamage(int amount)
     {
-        currentHealth -= amount;
+        if (CurrentHealth <= 0) return;
+        CurrentHealth = Mathf.Max(0, CurrentHealth - amount);
+        OnHealthChanged?.Invoke(CurrentHealth, maxHealth);
+        OnDamaged?.Invoke();
+        if(CurrentHealth == 0) OnDied?.Invoke();
     }
     //    public void ChangeHealth(int amount)
     // {
