@@ -1,27 +1,26 @@
 using TMPro;
 using UnityEngine;
 
+[RequireComponent(typeof(Health))]
 public class PlayerHealth : Health
 {
+    private Health health;
 
+//    public TMP_Text healthText;
+//    public Animator healthTextAnim;
 
-   public TMP_Text healthText;
-   public Animator healthTextAnim;
+//     private void Start()
+//     {
+//         base.Start();
+//         healthText.text = "HP: " + currentHealth + " / " + maxHealth;
+//     }
+    private void Awake() => health = GetComponent<Health>();
+    private void OnEnable() => health.OnDied += HandleDied;
+    private void OnDisable() => health.OnDied -= HandleDied;
 
-    private void Start()
+    private void HandleDied()
     {
-        base.Start();
-        healthText.text = "HP: " + currentHealth + " / " + maxHealth;
-    }
-   public void ChangeHealth(int amount)
-    {
-        currentHealth += amount;
-        healthTextAnim.Play("TextUpdate");
-        healthText.text = "HP: " + currentHealth + " / " + maxHealth;
-        if(currentHealth <= 0)
-        {
-            gameObject.SetActive(false);
-        }
-  
+        gameObject.SetActive(false);
+        GameManager.Instance.TriggerGameOver();
     }
 }
