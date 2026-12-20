@@ -13,11 +13,12 @@ public class Bullet : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Wall"))
-        {
-            Destroy(gameObject);
-            return;
-        }
+        //TODO: add Tag wall
+        // if (collision.CompareTag("Wall"))
+        // {
+        //     Destroy(gameObject);
+        //     return;
+        // }
         if(!string.IsNullOrEmpty(targetTag) && !collision.CompareTag(targetTag)) return;
 
         if(collision.TryGetComponent(out Health health))
