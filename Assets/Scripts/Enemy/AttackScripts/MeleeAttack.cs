@@ -20,5 +20,8 @@ public class MeleeAttack : EnemyAttack
 
         if (knockbackPower > 0f && player.TryGetComponent(out Player p))
             p.Knockback(transform, knockbackPower, knockbackDuration);
+    
+        if (TryGetComponent(out ChaseMovement chase))
+            chase.TriggerRetreat(player);
     }
 }

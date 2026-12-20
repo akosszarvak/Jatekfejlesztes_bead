@@ -46,7 +46,8 @@ public class PlayerShoot : MonoBehaviour
         if (bulletObj.TryGetComponent(out Rigidbody2D rb)){ 
             rb.gravityScale = 0f;
             rb.linearDamping = 0f;
-            rb.linearVelocity = firePoint.right * bulletSpeed;}
+            rb.linearVelocity = firePoint.right * bulletSpeed;
+        }
 
         Destroy(bulletObj, bulletLifetime);
         OnFired?.Invoke();

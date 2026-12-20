@@ -7,9 +7,16 @@ public class MainMenuUI : MonoBehaviour
         GameManager.Instance.StartNewRun(0);
     }
 
-        public void OnLevelSelected(int levelIndex)
+    public void OnLevelSelected(int levelIndex)
     {
         GameManager.Instance.StartNewRun(levelIndex);
+    }
+
+    public void BackToMainMenuClicked()
+    {
+        Debug.Log("back to menu clicked");
+        GameManager.Instance.TriggerMainMenu();
+        
     }
 
         public void OnQuitClicked()

@@ -286,6 +286,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -3628495631272175918, guid: 227ee4c4d24f8a746b298eb8ec2be471, type: 3}
+      propertyPath: range
+      value: 1.3
+      objectReference: {fileID: 0}
+    - target: {fileID: -3628495631272175918, guid: 227ee4c4d24f8a746b298eb8ec2be471, type: 3}
+      propertyPath: cooldown
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -3628495631272175918, guid: 227ee4c4d24f8a746b298eb8ec2be471, type: 3}
+      propertyPath: knockbackPower
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: -3628495631272175918, guid: 227ee4c4d24f8a746b298eb8ec2be471, type: 3}
+      propertyPath: debugAttackDuration
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4420464471026708429, guid: 227ee4c4d24f8a746b298eb8ec2be471, type: 3}
+      propertyPath: retreatDuration
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5404268924231672279, guid: 227ee4c4d24f8a746b298eb8ec2be471, type: 3}
       propertyPath: m_Name
       value: EnemyMelee
@@ -448,7 +468,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 40472ae34c0fa9c4198a1320288da1a5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
-  maxHealth: 3
 --- !u!70 &147509026
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -512,7 +531,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d3e91e3990888c94d96d366bd17638c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
-  maxHealth: 0
+  maxHealth: 10
 --- !u!1 &192679898
 GameObject:
   m_ObjectHideFlags: 0
@@ -8746,63 +8765,6 @@ MonoBehaviour:
       m_PostInfinity: 2
       m_RotationOrder: 4
   CustomBlends: {fileID: 0}
---- !u!1001 &637463634
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 5404268924231672279, guid: 227ee4c4d24f8a746b298eb8ec2be471, type: 3}
-      propertyPath: m_Name
-      value: EnemyMelee (1)
-      objectReference: {fileID: 0}
-    - target: {fileID: 8112167194658378407, guid: 227ee4c4d24f8a746b298eb8ec2be471, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -18.226564
-      objectReference: {fileID: 0}
-    - target: {fileID: 8112167194658378407, guid: 227ee4c4d24f8a746b298eb8ec2be471, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 6.9104137
-      objectReference: {fileID: 0}
-    - target: {fileID: 8112167194658378407, guid: 227ee4c4d24f8a746b298eb8ec2be471, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8112167194658378407, guid: 227ee4c4d24f8a746b298eb8ec2be471, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8112167194658378407, guid: 227ee4c4d24f8a746b298eb8ec2be471, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8112167194658378407, guid: 227ee4c4d24f8a746b298eb8ec2be471, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8112167194658378407, guid: 227ee4c4d24f8a746b298eb8ec2be471, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8112167194658378407, guid: 227ee4c4d24f8a746b298eb8ec2be471, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8112167194658378407, guid: 227ee4c4d24f8a746b298eb8ec2be471, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8112167194658378407, guid: 227ee4c4d24f8a746b298eb8ec2be471, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 227ee4c4d24f8a746b298eb8ec2be471, type: 3}
 --- !u!1 &903119169
 GameObject:
   m_ObjectHideFlags: 0
@@ -9900,4 +9862,3 @@ SceneRoots:
   - {fileID: 1282464507350176065}
   - {fileID: 45408283}
   - {fileID: 130395368}
-  - {fileID: 637463634}

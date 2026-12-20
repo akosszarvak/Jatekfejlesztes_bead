@@ -50,6 +50,11 @@ public class GameManager : MonoBehaviour
     public void RestartCurrentLevel() => LoadLevel(currentLevelIndex);
     public void TriggerGameOver() => SetState(GameState.GameOver);
 
+    public void TriggerMainMenu()
+    {
+        SetState(GameState.MainMenu);
+        SceneManager.LoadScene("MainMenu");
+    }
     public void CompleteCurrentLevel()
     {
         if(currentLevelIndex + 1 < levelScenes.Length)
