@@ -71,4 +71,10 @@ public class GameManager : MonoBehaviour
         State = next;
         OnStateChanged?.Invoke(State);
     }
+
+    public void AddScore(int amount)
+    {
+        Score += amount;
+        OnScoreChanged?.Invoke(Score);
+    }
 }
