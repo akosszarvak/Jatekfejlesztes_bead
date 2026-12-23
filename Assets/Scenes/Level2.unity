@@ -763,9 +763,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1322021288915972447, guid: 7fef01521924ac34faf22e5d7c1da443, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -22.253908
+      objectReference: {fileID: 0}
+    - target: {fileID: 1322021288915972447, guid: 7fef01521924ac34faf22e5d7c1da443, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -28.32556
+      objectReference: {fileID: 0}
     - target: {fileID: 5555548135559815874, guid: 7fef01521924ac34faf22e5d7c1da443, type: 3}
       propertyPath: m_Name
       value: == CAMERAS == (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5628698197572937975, guid: 7fef01521924ac34faf22e5d7c1da443, type: 3}
+      propertyPath: Target.TrackingTarget
+      value: 
+      objectReference: {fileID: 8614193490984169110}
+    - target: {fileID: 6663722864485226575, guid: 7fef01521924ac34faf22e5d7c1da443, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -22.253908
+      objectReference: {fileID: 0}
+    - target: {fileID: 6663722864485226575, guid: 7fef01521924ac34faf22e5d7c1da443, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -28.32556
       objectReference: {fileID: 0}
     - target: {fileID: 8072126391036284971, guid: 7fef01521924ac34faf22e5d7c1da443, type: 3}
       propertyPath: m_LocalPosition.x
@@ -24149,6 +24169,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 83e7ab9187deae74da5e7a2be17d8e03, type: 3}
+--- !u!4 &8614193490984169110 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3641456220327751329, guid: 83e7ab9187deae74da5e7a2be17d8e03, type: 3}
+  m_PrefabInstance: {fileID: 8614193490984169109}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &8644261165925426988
 GameObject:
   m_ObjectHideFlags: 0
