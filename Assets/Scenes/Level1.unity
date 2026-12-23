@@ -9786,6 +9786,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PlayerUI
       objectReference: {fileID: 0}
+    - target: {fileID: 3055379900894288485, guid: 70a7c4461b287aa459992127be22dcaa, type: 3}
+      propertyPath: panel
+      value: 
+      objectReference: {fileID: 8899532317944580670}
     - target: {fileID: 4029510955646203391, guid: 70a7c4461b287aa459992127be22dcaa, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -9875,6 +9879,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 70a7c4461b287aa459992127be22dcaa, type: 3}
+--- !u!1 &8899532317944580670 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 639322250518815481, guid: 70a7c4461b287aa459992127be22dcaa, type: 3}
+  m_PrefabInstance: {fileID: 8899532317944580669}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &9031218281286535641
 PrefabInstance:
   m_ObjectHideFlags: 0
