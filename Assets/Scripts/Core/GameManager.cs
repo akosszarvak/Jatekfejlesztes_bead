@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 
 
-public enum GameState {MainMenu, Playing, GameOver, Victory};
+public enum GameState {MainMenu, Playing, Paused, GameOver, Victory};
 
 public class GameManager : MonoBehaviour
 {
@@ -66,9 +66,18 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    public void TogglePause()
+    {
+    if (State == GameState.Playing) SetState(GameState.Paused);
+    else if (State == GameState.Paused) SetState(GameState.Playing);
+    }
+
     public void SetState(GameState next)
     {
         State = next;
+            Time.timeScale = (next == GameState.Paused || next == GameState.GameOver || next == GameState.Victory)
+        ? 0f
+        : 1f;
         OnStateChanged?.Invoke(State);
     }
 

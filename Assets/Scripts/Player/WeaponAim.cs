@@ -16,6 +16,7 @@ public class WeaponAim : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (GameManager.Instance != null && GameManager.Instance.State != GameState.Playing) return;
         if (cam == null) return;
 
         Vector2 screenPos = Mouse.current.position.ReadValue();
