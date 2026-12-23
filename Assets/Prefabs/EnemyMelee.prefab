@@ -258,8 +258,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c52ba64cbe93f3345b1f0080107cc6dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChaseMovement
-  speed: 2
+  speed: 1.25
   anim: {fileID: 0}
+  retreatDuration: 1.75
+  safeDistance: 5
+  retreatSpeedMultiplier: 1.2
 --- !u!114 &6898011966520521512
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -272,7 +275,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d3e91e3990888c94d96d366bd17638c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
-  maxHealth: 5
+  maxHealth: 2
 --- !u!114 &-7874408806549454377
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -315,3 +318,6 @@ MonoBehaviour:
   cooldown: 0
   debugAttackDuration: 0.5
   isAttacking: 0
+  damage: 1
+  knockbackPower: 5
+  knockbackDuration: 0.15

@@ -1,0 +1,2914 @@
+fileFormatVersion: 2
+guid: 8fc0ffdab7190d94c93e6f9f7abe7abf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5377391367322113628
+    second: christmas_tileset_0
+  - first:
+      213: 1683827713703573070
+    second: christmas_tileset_1
+  - first:
+      213: -7337237813761611150
+    second: christmas_tileset_2
+  - first:
+      213: -5158594792821218825
+    second: christmas_tileset_3
+  - first:
+      213: 4854229213375420335
+    second: christmas_tileset_4
+  - first:
+      213: -4529995488395076979
+    second: christmas_tileset_5
+  - first:
+      213: 3612245285540810481
+    second: christmas_tileset_6
+  - first:
+      213: -8581363130461275290
+    second: christmas_tileset_7
+  - first:
+      213: 8423718648586521113
+    second: christmas_tileset_8
+  - first:
+      213: 8563433625447953327
+    second: christmas_tileset_9
+  - first:
+      213: 6686232740526637933
+    second: christmas_tileset_10
+  - first:
+      213: 5577316440967509715
+    second: christmas_tileset_11
+  - first:
+      213: -8441134499115753874
+    second: christmas_tileset_12
+  - first:
+      213: -1958153344514470289
+    second: christmas_tileset_13
+  - first:
+      213: -9217138693950759315
+    second: christmas_tileset_14
+  - first:
+      213: 1734551460644483794
+    second: christmas_tileset_15
+  - first:
+      213: 989563167813279970
+    second: christmas_tileset_16
+  - first:
+      213: -2369019040217020413
+    second: christmas_tileset_17
+  - first:
+      213: 3290340347506578379
+    second: christmas_tileset_18
+  - first:
+      213: 761576826440730765
+    second: christmas_tileset_19
+  - first:
+      213: 3510603080189066490
+    second: christmas_tileset_20
+  - first:
+      213: -2423177256448772157
+    second: christmas_tileset_21
+  - first:
+      213: -1543546326442675857
+    second: christmas_tileset_22
+  - first:
+      213: 6595196094014824919
+    second: christmas_tileset_23
+  - first:
+      213: -4487550472277308579
+    second: christmas_tileset_24
+  - first:
+      213: -1823731803184940818
+    second: christmas_tileset_25
+  - first:
+      213: 8706269760111590681
+    second: christmas_tileset_26
+  - first:
+      213: 6402333507853752554
+    second: christmas_tileset_27
+  - first:
+      213: -5184763524704634108
+    second: christmas_tileset_28
+  - first:
+      213: 4389141696721417271
+    second: christmas_tileset_29
+  - first:
+      213: 1801800736648786424
+    second: christmas_tileset_30
+  - first:
+      213: -7118424632108215789
+    second: christmas_tileset_31
+  - first:
+      213: 2118234752510693280
+    second: christmas_tileset_32
+  - first:
+      213: -173679690949747984
+    second: christmas_tileset_33
+  - first:
+      213: 5039116378992419804
+    second: christmas_tileset_34
+  - first:
+      213: -2557113041062946230
+    second: christmas_tileset_35
+  - first:
+      213: -3209927384058115832
+    second: christmas_tileset_36
+  - first:
+      213: -5797201913146293267
+    second: christmas_tileset_37
+  - first:
+      213: 7491633426925163951
+    second: christmas_tileset_38
+  - first:
+      213: 2811690630366877818
+    second: christmas_tileset_39
+  - first:
+      213: -6416577293020342014
+    second: christmas_tileset_40
+  - first:
+      213: 2492593756604663660
+    second: christmas_tileset_41
+  - first:
+      213: -2449698007166132501
+    second: christmas_tileset_42
+  - first:
+      213: 4643311564434608873
+    second: christmas_tileset_43
+  - first:
+      213: 551276326209983134
+    second: christmas_tileset_44
+  - first:
+      213: -8565439256954502029
+    second: christmas_tileset_45
+  - first:
+      213: 733351822390951390
+    second: christmas_tileset_46
+  - first:
+      213: 5774305049892521725
+    second: christmas_tileset_47
+  - first:
+      213: 7217037869868698788
+    second: christmas_tileset_48
+  - first:
+      213: -6174679730861486131
+    second: christmas_tileset_49
+  - first:
+      213: 1265646632747147927
+    second: christmas_tileset_50
+  - first:
+      213: 7332846107934743214
+    second: christmas_tileset_51
+  - first:
+      213: -1521623654939309376
+    second: christmas_tileset_52
+  - first:
+      213: 6415566676874742489
+    second: christmas_tileset_53
+  - first:
+      213: -1820732631503840111
+    second: christmas_tileset_54
+  - first:
+      213: 6141390222189657876
+    second: christmas_tileset_55
+  - first:
+      213: -2475321451763694380
+    second: christmas_tileset_56
+  - first:
+      213: 7726523549920662612
+    second: christmas_tileset_57
+  - first:
+      213: 9203677137726276558
+    second: christmas_tileset_58
+  - first:
+      213: -6177612045965994829
+    second: christmas_tileset_59
+  - first:
+      213: 7217804063454983222
+    second: christmas_tileset_60
+  - first:
+      213: 7345215323187996934
+    second: christmas_tileset_61
+  - first:
+      213: 2989030281510331010
+    second: christmas_tileset_62
+  - first:
+      213: -8095503926602536643
+    second: christmas_tileset_63
+  - first:
+      213: 6902462923957830754
+    second: christmas_tileset_64
+  - first:
+      213: -867602852959784333
+    second: christmas_tileset_65
+  - first:
+      213: 5390913304933837541
+    second: christmas_tileset_66
+  - first:
+      213: 3736911329473881220
+    second: christmas_tileset_67
+  - first:
+      213: -8117754109617900435
+    second: christmas_tileset_68
+  - first:
+      213: 991071665904185781
+    second: christmas_tileset_69
+  - first:
+      213: 2193675587801575972
+    second: christmas_tileset_70
+  - first:
+      213: -6130597473886574165
+    second: christmas_tileset_71
+  - first:
+      213: -1228497853396191186
+    second: christmas_tileset_72
+  - first:
+      213: -5184224025301148609
+    second: christmas_tileset_73
+  - first:
+      213: -1682676316685565219
+    second: christmas_tileset_74
+  - first:
+      213: -759779213627093202
+    second: christmas_tileset_75
+  - first:
+      213: 3699593404024676123
+    second: christmas_tileset_76
+  - first:
+      213: -2356579040959689692
+    second: christmas_tileset_77
+  - first:
+      213: -4614590582613933986
+    second: christmas_tileset_78
+  - first:
+      213: 8062631436430465194
+    second: christmas_tileset_79
+  - first:
+      213: -8468477775738271083
+    second: christmas_tileset_80
+  - first:
+      213: -8235823170834569059
+    second: christmas_tileset_81
+  - first:
+      213: -3699906950090970414
+    second: christmas_tileset_82
+  - first:
+      213: 8525204092783019478
+    second: christmas_tileset_83
+  - first:
+      213: 986030710579737379
+    second: christmas_tileset_84
+  - first:
+      213: 5413066819285708546
+    second: christmas_tileset_85
+  - first:
+      213: 4671175591642882413
+    second: christmas_tileset_86
+  - first:
+      213: 6607632449286429174
+    second: christmas_tileset_87
+  - first:
+      213: -2938572831613354455
+    second: christmas_tileset_88
+  - first:
+      213: 2390213529279436185
+    second: christmas_tileset_89
+  - first:
+      213: 6625537147593839683
+    second: christmas_tileset_90
+  - first:
+      213: 2589465860464017021
+    second: christmas_tileset_91
+  - first:
+      213: 142058034325027660
+    second: christmas_tileset_92
+  - first:
+      213: -5971700530481564946
+    second: christmas_tileset_93
+  - first:
+      213: -6261801836444987420
+    second: christmas_tileset_94
+  - first:
+      213: -8349051609610036356
+    second: christmas_tileset_95
+  - first:
+      213: -3339700946696390308
+    second: christmas_tileset_96
+  - first:
+      213: 6422212647687294354
+    second: christmas_tileset_97
+  - first:
+      213: -34710931224308033
+    second: christmas_tileset_98
+  - first:
+      213: 4643762526773972955
+    second: christmas_tileset_99
+  - first:
+      213: 8739249458480211660
+    second: christmas_tileset_100
+  - first:
+      213: 2676349206142654199
+    second: christmas_tileset_101
+  - first:
+      213: -2258531912768122225
+    second: christmas_tileset_102
+  - first:
+      213: 129013558039939129
+    second: christmas_tileset_103
+  - first:
+      213: 8856105316126301297
+    second: christmas_tileset_104
+  - first:
+      213: 707399813401041517
+    second: christmas_tileset_105
+  - first:
+      213: 3080200870814876314
+    second: christmas_tileset_106
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: christmas_tileset 1_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 325
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2d7223d583d65440ab7e23e46c6c424
+      internalID: 1944305490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_1
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 321
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bfc115ce706d4642ae4e8681b2b925e
+      internalID: 1758465077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_2
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 325
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29e29322f5933e44a9d7e1ce2bb14fa8
+      internalID: -693806947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_3
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 321
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2a8dd6356a6ce840afcc1eea5fc56f4
+      internalID: 370949051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_4
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 322
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57d4375003278464ca1ed59bf5cfaac7
+      internalID: 2046811954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_5
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 321
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 496fe5dc699d6404f98b237f20cec548
+      internalID: -1008334221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_6
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 305
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aacecb6a9e55b0d4ba5aa4aeb3cbfbe6
+      internalID: -1147973457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_7
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 305
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0cd38bc970214b4cb8ed4e2df0fcd1a
+      internalID: 798978180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_8
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 305
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b064450d557b57f459e015662b6112d6
+      internalID: 1663604073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_9
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 305
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d460d55d7d1dd245a04532e3b1e7318
+      internalID: 1447116278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_10
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 304
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f04e79a1fec10b747891fcda22ee72b7
+      internalID: 2068863325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_11
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 306
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 502f2522589df9642986feb22bd08925
+      internalID: 804242460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_12
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 311
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 923ff353d04fd414cbfb9d20c5fc3ed1
+      internalID: 503371624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_13
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 304
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec663c4e9dbd34244ae5ac97088ee503
+      internalID: 2074231579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_14
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 306
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e32ef5f68a010bf47806eb177f9cd138
+      internalID: -1468747382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_15
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 306
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9446942e94c6b5340b1bf0a9f0236c50
+      internalID: 901507267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_16
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 311
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7aac60b6c3a304942b6ed7d29cf42b64
+      internalID: -1238383524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_17
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 305
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e8394dda775e8646b0eed1c627e78bc
+      internalID: 1801790488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_18
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 305
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d2c9f1ab9a2c8644b610587a01fae78
+      internalID: 874823965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_19
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 295
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 711f649c1bc2b1e4f8072c281d411a8c
+      internalID: -1407668632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_20
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 290
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 181148762cab8e941b9996369f6de8b0
+      internalID: -1311134733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_21
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 291
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b16ccf8749578c543aabc774b9ae3bf2
+      internalID: -248661145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_22
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 296
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d468234852536f4aa85aa1f15a548e3
+      internalID: -46276283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_23
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 290
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e06f1a1295c1f144bd92dc1566bb086
+      internalID: 1387783294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_24
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 289
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3df1962a3a7ffd429d35ba068d42c26
+      internalID: -1039949472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_25
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 292
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 062e48224ce418c458f9f0d413eff79e
+      internalID: 1681767340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_26
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 278
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 257030b96eed3f649ba8b377272a434e
+      internalID: -1822476461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_27
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 290
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd2bd5e0775c76d45ad5b03bce81c27a
+      internalID: -1108663650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_28
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 278
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c18070f1fc8ccd14da3f71b95f3f1709
+      internalID: -1328832617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_29
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 280
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32624e7373f13974ab9c0f1c1ead4f31
+      internalID: 655354467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_30
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 241
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7ded10db2b22b44ea0bffb87af7e8b5
+      internalID: -1676533371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_31
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 241
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0f89be06bb9eb448b2c77a556e6ec1f
+      internalID: 1016667472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_32
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 192
+        width: 62
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 112b8528f1f522a4d965ef89c8795be5
+      internalID: 991370263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_33
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 241
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68d491933af729a48a4ee13497a057ca
+      internalID: -1421831212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_34
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 241
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0067cf188c1f9494ab0f3060e3419d89
+      internalID: -877640876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_35
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 242
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be0e07768e7a8a342bd1501e264d57df
+      internalID: -1413548489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_36
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 244
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f86b6619feda5c46ab53295d2076cca
+      internalID: 1469677615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_37
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 259
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a3640253fe08d94c9f00f5bb9ee9b4d
+      internalID: 234970377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_38
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d223edec3290524590157e360e3a009
+      internalID: 1267560030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_39
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 208
+        width: 16
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66b1d2953f834f342925a5e6420bcde2
+      internalID: -304237685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_40
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 208
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee7331396e280ef40a96b59f3a541f51
+      internalID: -1991773197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_41
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 242
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44889150b8ee5404d9da1056623340d9
+      internalID: 1327618864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_42
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 193
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e2a71a47ed23ab4396744833a03bcff
+      internalID: -1787184757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_43
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 193
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5663e09232a7cd241b62881d0c3fd348
+      internalID: 403650159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_44
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 212
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6209f017379673840b815de83a6d6cf7
+      internalID: -1024104682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_45
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 196
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16152c06a3f4a734780a547c5f37a464
+      internalID: 405668489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_46
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 210
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9796b13e30fd8b140b62fe9c5868495b
+      internalID: -2080238397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_47
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 209
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f70f3b3c4a11b984c8efbafb134dcf88
+      internalID: -633442166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_48
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 215
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 310a8e1d2e52b2942ba14b8797cdd526
+      internalID: 1097359806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_49
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 209
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22926c9a79e32ed4bad38b68f5a325bb
+      internalID: -865494363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_50
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 210
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9467297a9b580b44d9df47d5e4f075c1
+      internalID: -1372694205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_51
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 209
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec5c9758ff97e754a9202cdb30638666
+      internalID: -1630976096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_52
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 215
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5461806538f0453489f14c6ad7de0288
+      internalID: 1717306983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_53
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 209
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 039e6e650cc989349981ada4579cdc64
+      internalID: -1606955872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_54
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 193
+        width: 30
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 474f75353c82d0641a1f82af72202d27
+      internalID: 1167448629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_55
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 193
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d40515b16c5034458159f2b8cc2fceb
+      internalID: -363293571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_56
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 193
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7542c8fee67c0044695a65d293215eb5
+      internalID: -233777838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_57
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 195
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f4c7fea22504b14eb7b9a119d6d1c96
+      internalID: 530795059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_58
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 194
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c16ef03102e3bc4aa56aa9cece5aca7
+      internalID: -325729544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_59
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 198
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2332af5f18672ee44ab0baf4b4b8c8f7
+      internalID: -1583742364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_60
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 193
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94bb0cec2266d2e4fa272293d117cb39
+      internalID: 848718889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_61
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 195
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f151b672825f99841bdaf963180a7e54
+      internalID: 2069547511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_62
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 194
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f461129ec7739644f91e30b404d739e6
+      internalID: -622670404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_63
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 198
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06d76cb217f5a74439d0a24494176de4
+      internalID: 23347903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_64
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 193
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f500190c749fa6b47b7f710cd8d1bf84
+      internalID: 1093340698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_65
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 182
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ca1866d02c568d4cb0f9599a064730f
+      internalID: 532693179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_66
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 182
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 370d7114c49bd0543b578995c807d8e8
+      internalID: -977481488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_67
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 177
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 087d3d8d89c425b42b25285ebeb835d1
+      internalID: 2075269609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_68
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 165
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c68ba95d9ddf8744bac93a1ee5b5c8e9
+      internalID: -765007716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_69
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 165
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d98e2bed0c03b284ba9eab51d76b03e7
+      internalID: -636200309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_70
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 178
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ca7bd1ca7e2cfe44a2ab996ce9f86c5
+      internalID: 1865033433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_71
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 177
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7272ae9ef169a7e4a89307f4981d7c36
+      internalID: 1057383311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_72
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 183
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 156936fa961be564182e32b32c0b5c02
+      internalID: 756218339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_73
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 177
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2a8cbacb68e4554eaaf95d9e0ad662a
+      internalID: 232927360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_74
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 178
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c2d9ef55154f6e41bdac30a7bde96d1
+      internalID: 489736381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_75
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 177
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4217e941f5b139e41bc6ed1d38dfa784
+      internalID: -1658453083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_76
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 183
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38a252f6c44cbee498b20d57de152ec7
+      internalID: 689547971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_77
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 177
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a1d8b30f4def5a4eb7fc630ac40a725
+      internalID: -183419262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_78
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 177
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caea3aded1fc9154b86afcb40fc38413
+      internalID: 1549226014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_79
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 178
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b606fc9cd0e5e34cb785a462ec4e5cb
+      internalID: -1734409133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_80
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 112
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa4a8de7facee214a932f8fcc3e5f251
+      internalID: -1266876110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_81
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 163
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8336e068d4ebbdf4e8d3f5bfd8da266c
+      internalID: -1121189858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_82
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 162
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60adc2051fb16d548962e0ab75085b88
+      internalID: -1173078152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_83
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 166
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6e53b402936f8d4c8777328f1afa633
+      internalID: -370408243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_84
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 161
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8851f022e249ed40bdd7b6c06351e64
+      internalID: 1567190334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_85
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 163
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21990ad8682953441b0c8e88f7f83c38
+      internalID: -1165249130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_86
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 162
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5e3b51474200e340913db9b97549586
+      internalID: -1918820857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_87
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 166
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 129a2d79643e87247badf354c677a713
+      internalID: 364267796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_88
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 161
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f987d3e9fa28fb4b84efb1f04369080
+      internalID: -280472819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_89
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 112
+        width: 16
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8674b2eb1e7238743ac64aba42ae0bad
+      internalID: -1166613222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_90
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 96
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9203425e175d9e040a79adb479dfa20d
+      internalID: -1336444621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_91
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 133
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27028277057ce9749a47c9d91d69e385
+      internalID: -582069906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_92
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 133
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ceee066ef423d824882c68b9cd17ca3a
+      internalID: 267399631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_93
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 115
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5042145b57476ea44bec45b4d99c65ec
+      internalID: 1460193997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_94
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 115
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae84525f16afa814a8008dc396654aca
+      internalID: 1729713440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_95
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 114
+        width: 12
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4ed33b5de66c0449a02b8bc0e87dedb
+      internalID: 547111251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_96
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 115
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 561d7476817f0a84b8308563a59c621b
+      internalID: 519281868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_97
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 115
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a79d755091b7024e95932d279c18420
+      internalID: 678494122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_98
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 114
+        width: 12
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8afe007e7f673cc4495a6edb5cd42cc9
+      internalID: -1512677762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: house1
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 3
+        width: 58
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 931dd68ab7675684ba429adf8c7c4a38
+      internalID: 703841537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_100
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 67
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cb6750e4f755634ea027edf6e7e68ee
+      internalID: 159859041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_101
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 67
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72c5d4a7fc027484a9d00371e590fe89
+      internalID: 1930869240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_102
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 66
+        width: 12
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d16460bf7602ed438bc088d2de90e6e
+      internalID: 1432521118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_103
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 67
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cce4c7b46838414e9a3f81a43a53149
+      internalID: -1928208062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_104
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 67
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30a1ca48d3fe5364c8709dcd6d395cd4
+      internalID: -1129331184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_105
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 66
+        width: 12
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60c51d5cbef8eed4e8e476b0874688d9
+      internalID: 1270659931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: christmas_tileset 1_106
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 3
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d57755aa2d4512f44867705c1711dc10
+      internalID: -302342114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 79a4e7177b203794492938224174f63a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      christmas_tileset 1_0: 1944305490
+      christmas_tileset 1_1: 1758465077
+      christmas_tileset 1_10: 2068863325
+      christmas_tileset 1_100: 159859041
+      christmas_tileset 1_101: 1930869240
+      christmas_tileset 1_102: 1432521118
+      christmas_tileset 1_103: -1928208062
+      christmas_tileset 1_104: -1129331184
+      christmas_tileset 1_105: 1270659931
+      christmas_tileset 1_106: -302342114
+      christmas_tileset 1_11: 804242460
+      christmas_tileset 1_12: 503371624
+      christmas_tileset 1_13: 2074231579
+      christmas_tileset 1_14: -1468747382
+      christmas_tileset 1_15: 901507267
+      christmas_tileset 1_16: -1238383524
+      christmas_tileset 1_17: 1801790488
+      christmas_tileset 1_18: 874823965
+      christmas_tileset 1_19: -1407668632
+      christmas_tileset 1_2: -693806947
+      christmas_tileset 1_20: -1311134733
+      christmas_tileset 1_21: -248661145
+      christmas_tileset 1_22: -46276283
+      christmas_tileset 1_23: 1387783294
+      christmas_tileset 1_24: -1039949472
+      christmas_tileset 1_25: 1681767340
+      christmas_tileset 1_26: -1822476461
+      christmas_tileset 1_27: -1108663650
+      christmas_tileset 1_28: -1328832617
+      christmas_tileset 1_29: 655354467
+      christmas_tileset 1_3: 370949051
+      christmas_tileset 1_30: -1676533371
+      christmas_tileset 1_31: 1016667472
+      christmas_tileset 1_32: 991370263
+      christmas_tileset 1_33: -1421831212
+      christmas_tileset 1_34: -877640876
+      christmas_tileset 1_35: -1413548489
+      christmas_tileset 1_36: 1469677615
+      christmas_tileset 1_37: 234970377
+      christmas_tileset 1_38: 1267560030
+      christmas_tileset 1_39: -304237685
+      christmas_tileset 1_4: 2046811954
+      christmas_tileset 1_40: -1991773197
+      christmas_tileset 1_41: 1327618864
+      christmas_tileset 1_42: -1787184757
+      christmas_tileset 1_43: 403650159
+      christmas_tileset 1_44: -1024104682
+      christmas_tileset 1_45: 405668489
+      christmas_tileset 1_46: -2080238397
+      christmas_tileset 1_47: -633442166
+      christmas_tileset 1_48: 1097359806
+      christmas_tileset 1_49: -865494363
+      christmas_tileset 1_5: -1008334221
+      christmas_tileset 1_50: -1372694205
+      christmas_tileset 1_51: -1630976096
+      christmas_tileset 1_52: 1717306983
+      christmas_tileset 1_53: -1606955872
+      christmas_tileset 1_54: 1167448629
+      christmas_tileset 1_55: -363293571
+      christmas_tileset 1_56: -233777838
+      christmas_tileset 1_57: 530795059
+      christmas_tileset 1_58: -325729544
+      christmas_tileset 1_59: -1583742364
+      christmas_tileset 1_6: -1147973457
+      christmas_tileset 1_60: 848718889
+      christmas_tileset 1_61: 2069547511
+      christmas_tileset 1_62: -622670404
+      christmas_tileset 1_63: 23347903
+      christmas_tileset 1_64: 1093340698
+      christmas_tileset 1_65: 532693179
+      christmas_tileset 1_66: -977481488
+      christmas_tileset 1_67: 2075269609
+      christmas_tileset 1_68: -765007716
+      christmas_tileset 1_69: -636200309
+      christmas_tileset 1_7: 798978180
+      christmas_tileset 1_70: 1865033433
+      christmas_tileset 1_71: 1057383311
+      christmas_tileset 1_72: 756218339
+      christmas_tileset 1_73: 232927360
+      christmas_tileset 1_74: 489736381
+      christmas_tileset 1_75: -1658453083
+      christmas_tileset 1_76: 689547971
+      christmas_tileset 1_77: -183419262
+      christmas_tileset 1_78: 1549226014
+      christmas_tileset 1_79: -1734409133
+      christmas_tileset 1_8: 1663604073
+      christmas_tileset 1_80: -1266876110
+      christmas_tileset 1_81: -1121189858
+      christmas_tileset 1_82: -1173078152
+      christmas_tileset 1_83: -370408243
+      christmas_tileset 1_84: 1567190334
+      christmas_tileset 1_85: -1165249130
+      christmas_tileset 1_86: -1918820857
+      christmas_tileset 1_87: 364267796
+      christmas_tileset 1_88: -280472819
+      christmas_tileset 1_89: -1166613222
+      christmas_tileset 1_9: 1447116278
+      christmas_tileset 1_90: -1336444621
+      christmas_tileset 1_91: -582069906
+      christmas_tileset 1_92: 267399631
+      christmas_tileset 1_93: 1460193997
+      christmas_tileset 1_94: 1729713440
+      christmas_tileset 1_95: 547111251
+      christmas_tileset 1_96: 519281868
+      christmas_tileset 1_97: 678494122
+      christmas_tileset 1_98: -1512677762
+      house1: 703841537
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
